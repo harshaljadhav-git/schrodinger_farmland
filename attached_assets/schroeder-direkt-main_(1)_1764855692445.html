@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Schröder Direkt – Regionale Produkte vom Hof</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Schröder Logo -->
+        <img src="schroeder-logo.png" alt="Heinrich Schröder Landmaschinen KG" class="h-8 w-auto" />
+        <span class="font-semibold text-lg tracking-tight">Schröder Direkt</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#produkte" class="hover:text-emerald-700">Produkte</a>
+        <a href="#hoefe" class="hover:text-emerald-700">Höfe</a>
+        <a href="#warum" class="hover:text-emerald-700">Warum wir das machen</a>
+        <a href="#so-funktionierts" class="hover:text-emerald-700">So funktioniert’s</a>
+        <a href="#landwirt" class="hover:text-emerald-700">Für Landwirte</a>
+      </nav>
+      <div class="flex items-center gap-3 text-sm">
+        <a href="schroeder-direkt-login.html" class="hidden md:inline-flex px-3 py-1.5 rounded-full border border-slate-300 hover:border-emerald-600 hover:text-emerald-700">
+          Login
+        </a>
+        <a href="#produkte" class="px-4 py-1.5 rounded-full bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700">
+          Jetzt einkaufen
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-emerald-50 to-slate-50">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">
+          Regionale Lebensmittel<br />
+          <span class="text-emerald-700">direkt von deinen Landwirten</span>
+        </h1>
+        <p class="text-slate-700 mb-6">
+          Bestelle frische Produkte direkt vom Hof – ohne Zwischenhandel.
+          Unsere Partner-Landwirte aus deiner Region liefern bequem zu dir nach Hause
+          oder zur Abholung am Hof.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-4">
+          <a href="#produkte" class="px-5 py-2 rounded-full bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700">
+            Regionale Produkte entdecken
+          </a>
+          <a href="#hoefe" class="px-5 py-2 rounded-full border border-slate-300 text-sm hover:border-emerald-600 hover:text-emerald-700">
+            Höfe in deiner Nähe ansehen
+          </a>
+        </div>
+        <p class="text-xs text-slate-500">
+          Schröder Direkt vermittelt nur – die Produkte kommen direkt von geprüften Landwirten.
+        </p>
+      </div>
+      <div class="relative">
+        <div class="rounded-3xl overflow-hidden shadow-lg bg-white">
+          <img
+            src="https://images.pexels.com/photos/3184183/pexels-photo-3184183.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Regionale Lebensmittel"
+            class="w-full h-64 md:h-80 object-cover"
+          />
+        </div>
+        <div class="absolute -bottom-6 -left-4 bg-white rounded-2xl shadow-md px-4 py-3 text-xs md:text-sm">
+          <p class="font-semibold">Über 120 Höfe</p>
+          <p class="text-slate-600">direkt mit ihren Kunden verbunden</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produkte -->
+  <section id="produkte" class="max-w-6xl mx-auto px-4 py-10">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-xl md:text-2xl font-semibold">Beliebte Produkte in deiner Region</h2>
+      <button class="text-sm text-emerald-700 hover:underline">Alle Produkte ansehen</button>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-4 text-xs">
+      <button class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">Alles</button>
+      <button class="px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-emerald-600">Gemüse</button>
+      <button class="px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-emerald-600">Fleisch & Wurst</button>
+      <button class="px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-emerald-600">Milch & Käse</button>
+      <button class="px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-emerald-600">Kartoffeln</button>
+      <button class="px-3 py-1 rounded-full bg-white border border-slate-200 hover:border-emerald-600">Honig & Feinkost</button>
+    </div>
+
+    <div class="grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <!-- Produktkarte 1 -->
+      <a href="schroeder-direkt-produkt.html" class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+        <img
+          src="https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Kartoffeln"
+          class="h-36 w-full object-cover"
+        />
+        <div class="p-4 flex flex-col flex-1">
+          <h3 class="font-semibold text-sm mb-1">Speisekartoffeln festkochend</h3>
+          <p class="text-xs text-slate-600 mb-2">5 kg Sack • Hof Meyer</p>
+          <div class="mt-auto flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-sm">7,90 €</p>
+              <p class="text-[11px] text-slate-500">1,58 €/kg • Ab Hof & Versand</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">
+              Details ansehen
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Produktkarte 2 -->
+      <a href="schroeder-direkt-produkt.html" class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+        <img
+          src="https://images.pexels.com/photos/4109951/pexels-photo-4109951.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Rindfleisch"
+          class="h-36 w-full object-cover"
+        />
+        <div class="p-4 flex flex-col flex-1">
+          <h3 class="font-semibold text-sm mb-1">Rindfleisch-Paket „Grill & Genuss“</h3>
+          <p class="text-xs text-slate-600 mb-2">3 kg gemischt • Biohof Schröder</p>
+          <div class="mt-auto flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-sm">54,00 €</p>
+              <p class="text-[11px] text-slate-500">Gekühlter Expressversand</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">
+              Details ansehen
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Produktkarte 3 -->
+      <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col">
+        <img
+          src="https://images.pexels.com/photos/1431330/pexels-photo-1431330.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Gemüsekorb"
+          class="h-36 w-full object-cover"
+        />
+        <div class="p-4 flex flex-col flex-1">
+          <h3 class="font-semibold text-sm mb-1">Saisonaler Gemüsekorb</h3>
+          <p class="text-xs text-slate-600 mb-2">ca. 4 kg • Gemüsegarten Hübner</p>
+          <div class="mt-auto flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-sm">19,50 €</p>
+              <p class="text-[11px] text-slate-500">Wöchentliche Lieferung</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">
+              Details ansehen
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produktkarte 4 -->
+      <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col">
+        <img
+          src="https://images.pexels.com/photos/3735154/pexels-photo-3735154.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Eier"
+          class="h-36 w-full object-cover"
+        />
+        <div class="p-4 flex flex-col flex-1">
+          <h3 class="font-semibold text-sm mb-1">Frische Freilandeier</h3>
+          <p class="text-xs text-slate-600 mb-2">10er Pack • Hof Schulte</p>
+          <div class="mt-auto flex items-center justify-between">
+            <div>
+              <p class="font-semibold text-sm">3,80 €</p>
+              <p class="text-[11px] text-slate-500">Nur Abholung</p>
+            </div>
+            <span class="px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">
+              Details ansehen
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Höfe -->
+  <section id="hoefe" class="bg-white border-y border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-12">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-xl md:text-2xl font-semibold mb-1">Unsere Partnerhöfe</h2>
+          <p class="text-sm text-slate-600">
+            Jeder Hof wird von uns geprüft. Du kaufst direkt beim Erzeuger – transparent und fair.
+          </p>
+        </div>
+        <button class="text-sm text-emerald-700 hover:underline">
+          Alle Höfe anzeigen
+        </button>
+      </div>
+
+      <div class="grid gap-5 grid-cols-1 md:grid-cols-3">
+        <a href="schroeder-direkt-hof-biohof-schroeder.html" class="bg-slate-50 rounded-2xl p-4 border border-slate-100 hover:shadow-md transition-shadow">
+          <p class="text-xs uppercase tracking-wide text-slate-500 mb-1">Familienbetrieb</p>
+          <h3 class="font-semibold text-sm mb-1">Biohof Schröder</h3>
+          <p class="text-xs text-slate-600 mb-2">Rindfleisch, Kartoffeln, Getreide</p>
+          <p class="text-[11px] text-slate-500 mb-3">Wildeshausen • Lieferung & Abholung</p>
+          <p class="text-[11px] text-emerald-800 bg-emerald-50 inline-flex px-2 py-1 rounded-full">
+            Seit 6 Generationen in Familienhand
+          </p>
+        </a>
+        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+          <p class="text-xs uppercase tracking-wide text-slate-500 mb-1">Gemüse & Feinkost</p>
+          <h3 class="font-semibold text-sm mb-1">Gemüsegarten Hübner</h3>
+          <p class="text-xs text-slate-600 mb-2">Gemüsekisten, Kräuter, Salate</p>
+          <p class="text-[11px] text-slate-500 mb-3">Cloppenburg • Abo-Lieferung</p>
+          <p class="text-[11px] text-emerald-800 bg-emerald-50 inline-flex px-2 py-1 rounded-full">
+            Saisonale Kisten ab 15 €/Woche
+          </p>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+          <p class="text-xs uppercase tracking-wide text-slate-500 mb-1">Hofladen</p>
+          <h3 class="font-semibold text-sm mb-1">Hof Meyer</h3>
+          <p class="text-xs text-slate-600 mb-2">Eier, Kartoffeln, Milchprodukte</p>
+          <p class="text-[11px] text-slate-500 mb-3">Vechta • Abholung</p>
+          <p class="text-[11px] text-emerald-800 bg-emerald-50 inline-flex px-2 py-1 rounded-full">
+            24/7-Hofautomat vor Ort
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Warum wir das machen -->
+  <section id="warum" class="max-w-6xl mx-auto px-4 py-10 md:py-12">
+    <div class="bg-white rounded-3xl border border-slate-100 p-6 md:p-8 shadow-sm">
+      <h2 class="text-xl md:text-2xl font-semibold mb-3">Warum wir Schröder Direkt machen</h2>
+      <p class="text-sm text-slate-700 mb-4">
+        Seit Generationen arbeiten wir Seite an Seite mit Landwirten. Wir sehen täglich, wie viel Leidenschaft,
+        Verantwortung und unternehmerisches Risiko in jedem Hektar Acker, in jedem Tier und in jedem Hof steckt.
+      </p>
+      <div class="grid gap-5 md:grid-cols-3 text-sm">
+        <div>
+          <p class="font-semibold text-emerald-800 mb-1">Mehr Wertschöpfung auf dem Hof</p>
+          <p class="text-slate-700 text-sm">
+            Mit Schröder Direkt geben wir Landwirten die Möglichkeit, ihre Produkte direkt zu fairen Preisen zu verkaufen –
+            ohne eigenen Onlineshop, ohne Technik-Hürden.
+          </p>
+        </div>
+        <div>
+          <p class="font-semibold text-emerald-800 mb-1">Transparenz für Verbraucher</p>
+          <p class="text-slate-700 text-sm">
+            Endkunden sehen, woher ihre Lebensmittel kommen, wie sie produziert wurden und wer dahintersteht.
+            Das schafft Vertrauen und eine echte Beziehung zwischen Hof und Tisch.
+          </p>
+        </div>
+        <div>
+          <p class="font-semibold text-emerald-800 mb-1">Starke Regionen</p>
+          <p class="text-slate-700 text-sm">
+            Regionalität ist mehr als ein Trend: Sie stärkt ländliche Räume, sichert Arbeitsplätze und reduziert Wege.
+            Wir verbinden unsere Technik- und Branchenkompetenz mit der Stärke unserer Kunden.
+          </p>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-4">
+        Unsere Rolle: Wir vermitteln, sorgen für eine sichere Zahlungsabwicklung und stellen die digitale Infrastruktur.
+        Die Wertschöpfung bleibt dort, wo sie hingehört – auf den Höfen.
+      </p>
+    </div>
+  </section>
+
+  <!-- So funktioniert's -->
+  <section id="so-funktionierts" class="max-w-6xl mx-auto px-4 py-10 md:py-12">
+    <h2 class="text-xl md:text-2xl font-semibold mb-4">So funktioniert Schröder Direkt</h2>
+    <div class="grid gap-6 md:grid-cols-3 text-sm">
+      <div class="bg-white rounded-2xl border border-slate-100 p-4">
+        <p class="text-xs font-semibold text-emerald-700 mb-1">1. Produkte wählen</p>
+        <p class="text-slate-700">
+          Du wählst deine Lieblingsprodukte von verschiedenen Höfen aus deiner Region – alles in einem Warenkorb.
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-100 p-4">
+        <p class="text-xs font-semibold text-emerald-700 mb-1">2. Sicher bezahlen</p>
+        <p class="text-slate-700">
+          Du bezahlst sicher über unsere Plattform. Wir leiten den Betrag abzüglich 15 % Plattformgebühr an die Höfe weiter.
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-100 p-4">
+        <p class="text-xs font-semibold text-emerald-700 mb-1">3. Direkt vom Hof</p>
+        <p class="text-slate-700">
+          Deine Bestellung wird direkt von den Landwirten verpackt und versendet – oder für dich zur Abholung vorbereitet.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Für Landwirte -->
+  <section id="landwirt" class="bg-emerald-700">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-12 text-white">
+      <div class="md:flex md:items-center md:justify-between gap-6">
+        <div class="mb-4 md:mb-0">
+          <h2 class="text-xl md:text-2xl font-semibold mb-2">Für Landwirte: Direktvermarktung ohne eigenen Onlineshop</h2>
+          <p class="text-sm text-emerald-100 max-w-xl">
+            Erreiche neue Kunden in deiner Region, ohne dich um Technik, Zahlung oder rechtliche Themen kümmern zu müssen.
+            Du behältst die Kontrolle über deine Produkte – wir vermitteln und kümmern uns um die Zahlungsströme.
+          </p>
+        </div>
+        <div class="flex flex-col items-start gap-2">
+          <a href="schroeder-direkt-login.html" class="px-5 py-2 rounded-full bg-white text-emerald-800 text-sm font-medium hover:bg-emerald-50">
+            Als Hof registrieren
+          </a>
+          <p class="text-[11px] text-emerald-100">
+            15 % Provision pro Bestellung • keine Einrichtungsgebühr im Pilotzeitraum
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-200 text-xs">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <p>© Schröder Direkt – Eine Plattform für regionale Landwirtschaft.</p>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-white">Impressum</a>
+        <a href="#" class="hover:text-white">Datenschutz</a>
+        <a href="#" class="hover:text-white">AGB</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login & Registrierung – Schröder Direkt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="schroeder-logo.png" alt="Heinrich Schröder Landmaschinen KG" class="h-8 w-auto" />
+        <span class="font-semibold text-lg tracking-tight">Schröder Direkt</span>
+      </div>
+      <a href="schroeder-direkt-main.html" class="text-sm text-emerald-700 hover:underline">
+        Zurück zur Startseite
+      </a>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-4xl mx-auto px-4 py-8 md:py-12">
+    <div class="mb-6">
+      <h1 class="text-2xl md:text-3xl font-semibold tracking-tight mb-2">Login & Registrierung</h1>
+      <p class="text-sm text-slate-600">
+        Hier melden sich Kund:innen und Landwirt:innen bei Schröder Direkt an. In einem späteren Schritt
+        kann dieses Layout direkt an ein Identity-System (z. B. Azure AD B2C, Auth0, eigene Lösung) angebunden werden.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-3xl border border-slate-100 shadow-sm p-4 md:p-6">
+      <!-- Rolle wählen -->
+      <div class="flex flex-wrap gap-3 mb-5 text-sm">
+        <button class="px-4 py-1.5 rounded-full bg-emerald-600 text-white font-medium">
+          Ich bin Landwirt
+        </button>
+        <button class="px-4 py-1.5 rounded-full bg-slate-100 text-slate-700">
+          Ich bin Kund:in
+        </button>
+      </div>
+
+      <!-- Tabs Login / Registrierung (nur optisch) -->
+      <div class="flex border-b border-slate-200 mb-4 text-sm">
+        <button class="px-4 py-2 border-b-2 border-emerald-600 text-emerald-700 font-medium">
+          Einloggen
+        </button>
+        <button class="px-4 py-2 text-slate-500 hover:text-slate-700">
+          Registrieren
+        </button>
+      </div>
+
+      <!-- Login-Form (statisch) -->
+      <form class="space-y-4 text-sm">
+        <div>
+          <label class="block text-slate-700 mb-1" for="email">E-Mail-Adresse</label>
+          <input id="email" type="email" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="name@beispiel.de" />
+        </div>
+        <div>
+          <label class="block text-slate-700 mb-1" for="password">Passwort</label>
+          <input id="password" type="password" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="••••••••" />
+        </div>
+        <div class="flex items-center justify-between">
+          <label class="flex items-center gap-2 text-xs text-slate-600">
+            <input type="checkbox" class="rounded border-slate-300" />
+            Angemeldet bleiben
+          </label>
+          <a href="#" class="text-xs text-emerald-700 hover:underline">Passwort vergessen?</a>
+        </div>
+        <button type="button" class="w-full mt-2 px-4 py-2.5 rounded-full bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700">
+          Einloggen
+        </button>
+      </form>
+
+      <!-- Trennlinie -->
+      <div class="flex items-center gap-3 my-6">
+        <div class="flex-1 h-px bg-slate-200"></div>
+        <span class="text-[11px] uppercase tracking-wide text-slate-400">oder neu registrieren</span>
+        <div class="flex-1 h-px bg-slate-200"></div>
+      </div>
+
+      <!-- Registrierungs-Form (Mock) -->
+      <form class="space-y-4 text-sm">
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-name">Name / Hofname</label>
+            <input id="reg-name" type="text" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Biohof Schröder" />
+          </div>
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-contact">Ansprechpartner</label>
+            <input id="reg-contact" type="text" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Vor- und Nachname" />
+          </div>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-email">E-Mail-Adresse</label>
+            <input id="reg-email" type="email" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="hof@beispiel.de" />
+          </div>
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-phone">Telefon</label>
+            <input id="reg-phone" type="tel" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="+49 ..." />
+          </div>
+        </div>
+        <div>
+          <label class="block text-slate-700 mb-1" for="reg-address">Ort / Region</label>
+          <input id="reg-address" type="text" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="z. B. Wildeshausen, Niedersachsen" />
+        </div>
+        <div>
+          <label class="block text-slate-700 mb-1" for="reg-focus">Betriebsschwerpunkte</label>
+          <input id="reg-focus" type="text" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="z. B. Rindfleisch, Kartoffeln, Getreide" />
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-password">Passwort</label>
+            <input id="reg-password" type="password" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="••••••••" />
+          </div>
+          <div>
+            <label class="block text-slate-700 mb-1" for="reg-password2">Passwort wiederholen</label>
+            <input id="reg-password2" type="password" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="••••••••" />
+          </div>
+        </div>
+        <div class="flex items-start gap-2 text-xs text-slate-600">
+          <input type="checkbox" class="mt-1 rounded border-slate-300" />
+          <span>
+            Ich akzeptiere die <a href="#" class="text-emerald-700 hover:underline">AGB</a> und habe die
+            <a href="#" class="text-emerald-700 hover:underline">Datenschutzhinweise</a> gelesen.
+          </span>
+        </div>
+        <button type="button" class="w-full mt-2 px-4 py-2.5 rounded-full bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700">
+          Als Hof registrieren (Demo)
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-200 text-xs mt-4">
+    <div class="max-w-4xl mx-auto px-4 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <p>© Schröder Direkt – Eine Plattform für regionale Landwirtschaft.</p>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-white">Impressum</a>
+        <a href="#" class="hover:text-white">Datenschutz</a>
+        <a href="#" class="hover:text-white">AGB</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

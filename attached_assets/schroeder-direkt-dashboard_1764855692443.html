@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hof-Dashboard – Schröder Direkt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div class="min-h-screen flex">
+    <!-- Sidebar -->
+    <aside class="w-60 bg-slate-900 text-slate-100 flex flex-col">
+      <div class="px-4 py-4 flex items-center gap-3 border-b border-slate-800">
+        <img src="schroeder-logo.png" alt="Heinrich Schröder Landmaschinen KG" class="h-7 w-auto bg-white rounded px-1 py-0.5" />
+        <div>
+          <p class="text-xs text-slate-400">Hof-Dashboard</p>
+          <p class="text-sm font-semibold">Schröder Direkt</p>
+        </div>
+      </div>
+      <nav class="px-3 py-4 text-sm flex-1">
+        <p class="text-[11px] uppercase tracking-wide text-slate-500 mb-2 px-1">Übersicht</p>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl bg-slate-800 text-white mb-1">
+          <span>🏠</span><span>Start</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl hover:bg-slate-800 mb-1">
+          <span>📦</span><span>Produkte</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl hover:bg-slate-800 mb-1">
+          <span>🧾</span><span>Bestellungen</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl hover:bg-slate-800 mb-1">
+          <span>💶</span><span>Auszahlungen</span>
+        </a>
+
+        <p class="text-[11px] uppercase tracking-wide text-slate-500 mt-5 mb-2 px-1">Einstellungen</p>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl hover:bg-slate-800 mb-1">
+          <span>🏡</span><span>Hofprofil</span>
+        </a>
+        <a href="#" class="flex items-center gap-2 px-2.5 py-2 rounded-xl hover:bg-slate-800 mb-1">
+          <span>⚙️</span><span>Konto & Rechtliches</span>
+        </a>
+      </nav>
+      <div class="px-3 py-3 border-t border-slate-800 text-xs">
+        <p class="text-slate-400 mb-1">Angemeldet als</p>
+        <p class="font-semibold text-slate-100">Biohof Schröder</p>
+        <button class="mt-2 text-slate-400 hover:text-white">Abmelden</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col">
+      <!-- Topbar -->
+      <header class="h-14 bg-white border-b border-slate-200 flex items-center justify-between px-4">
+        <div>
+          <p class="text-xs text-slate-500">Heute</p>
+          <p class="text-sm font-semibold text-slate-800">Überblick über deinen Hof</p>
+        </div>
+        <div class="flex items-center gap-4 text-xs">
+          <span class="px-2 py-1 rounded-full bg-emerald-50 text-emerald-800">
+            Status: Aktiv
+          </span>
+          <button class="px-3 py-1.5 rounded-full border border-slate-200 text-slate-700 hover:border-emerald-600 hover:text-emerald-700">
+            Hilfe & Support
+          </button>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="flex-1 p-4 md:p-6 space-y-6 overflow-auto">
+        <!-- KPI Cards -->
+        <section class="grid gap-4 md:grid-cols-4 text-sm">
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="text-xs text-slate-500 mb-1">Bestellungen (diese Woche)</p>
+            <p class="text-2xl font-semibold">18</p>
+            <p class="text-[11px] text-emerald-700 mt-1">+4 im Vergleich zur Vorwoche</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="text-xs text-slate-500 mb-1">Umsatz (netto)</p>
+            <p class="text-2xl font-semibold">1.245 €</p>
+            <p class="text-[11px] text-slate-500 mt-1">inkl. Schröder Direkt Provision 15 %</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="text-xs text-slate-500 mb-1">Offene Bestellungen</p>
+            <p class="text-2xl font-semibold">6</p>
+            <p class="text-[11px] text-slate-500 mt-1">Bitte heute versenden</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="text-xs text-slate-500 mb-1">Nächste Auszahlung</p>
+            <p class="text-2xl font-semibold">Freitag</p>
+            <p class="text-[11px] text-slate-500 mt-1">voraussichtlich 820 €</p>
+          </div>
+        </section>
+
+        <!-- Produkte & Bestellungen -->
+        <section class="grid gap-6 lg:grid-cols-3">
+          <!-- Produkte -->
+          <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-100 p-4 md:p-5 text-sm">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="font-semibold text-slate-800">Deine Produkte</h2>
+              <button class="px-3 py-1.5 rounded-full bg-emerald-600 text-white text-xs hover:bg-emerald-700">
+                Neues Produkt anlegen
+              </button>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs md:text-sm">
+                <thead class="text-slate-500 text-xs border-b border-slate-200">
+                  <tr>
+                    <th class="text-left py-2 pr-2">Produkt</th>
+                    <th class="text-left py-2 pr-2">Preis</th>
+                    <th class="text-left py-2 pr-2">Verfügbarkeit</th>
+                    <th class="text-left py-2 pr-2">Status</th>
+                    <th class="text-right py-2 pl-2">Aktion</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr>
+                    <td class="py-2 pr-2">
+                      <p class="font-medium">Rindfleisch-Paket „Grill & Genuss“</p>
+                      <p class="text-[11px] text-slate-500">3 kg • gekühlter Versand</p>
+                    </td>
+                    <td class="py-2 pr-2">54,00 €</td>
+                    <td class="py-2 pr-2">12 verfügbar</td>
+                    <td class="py-2 pr-2">
+                      <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">Aktiv</span>
+                    </td>
+                    <td class="py-2 pl-2 text-right">
+                      <button class="text-xs text-emerald-700 hover:underline">Bearbeiten</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-2 pr-2">
+                      <p class="font-medium">Speisekartoffeln festkochend (5 kg)</p>
+                      <p class="text-[11px] text-slate-500">Ab Hof & Versand</p>
+                    </td>
+                    <td class="py-2 pr-2">7,90 €</td>
+                    <td class="py-2 pr-2">48 verfügbar</td>
+                    <td class="py-2 pr-2">
+                      <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">Aktiv</span>
+                    </td>
+                    <td class="py-2 pl-2 text-right">
+                      <button class="text-xs text-emerald-700 hover:underline">Bearbeiten</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-2 pr-2">
+                      <p class="font-medium">Gemischte Suppenknochen</p>
+                      <p class="text-[11px] text-slate-500">2 kg • nur Abholung</p>
+                    </td>
+                    <td class="py-2 pr-2">8,50 €</td>
+                    <td class="py-2 pr-2">Ausverkauft</td>
+                    <td class="py-2 pr-2">
+                      <span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px]">Pausiert</span>
+                    </td>
+                    <td class="py-2 pl-2 text-right">
+                      <button class="text-xs text-emerald-700 hover:underline">Reaktivieren</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Offene Bestellungen -->
+          <div class="bg-white rounded-2xl border border-slate-100 p-4 md:p-5 text-sm">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="font-semibold text-slate-800">Offene Bestellungen</h2>
+              <button class="text-xs text-emerald-700 hover:underline">Alle ansehen</button>
+            </div>
+            <ul class="space-y-3 text-xs">
+              <li class="border border-slate-100 rounded-xl p-3">
+                <div class="flex items-center justify-between mb-1">
+                  <p class="font-medium text-slate-800">#2025-1048</p>
+                  <span class="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px]">
+                    Vorbereitung
+                  </span>
+                </div>
+                <p class="text-slate-600">Rindfleisch-Paket „Grill & Genuss“ • 2 Stück</p>
+                <p class="text-slate-500 mt-1">Lieferung: DHL Express • Versand bis morgen</p>
+              </li>
+              <li class="border border-slate-100 rounded-xl p-3">
+                <div class="flex items-center justify-between mb-1">
+                  <p class="font-medium text-slate-800">#2025-1049</p>
+                  <span class="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px]">
+                    Vorbereitung
+                  </span>
+                </div>
+                <p class="text-slate-600">Speisekartoffeln 5 kg • 3 Stück</p>
+                <p class="text-slate-500 mt-1">Abholung am Hof • Samstag</p>
+              </li>
+              <li class="border border-slate-100 rounded-xl p-3">
+                <div class="flex items-center justify-between mb-1">
+                  <p class="font-medium text-slate-800">#2025-1050</p>
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px]">
+                    Versandlabel erstellt
+                  </span>
+                </div>
+                <p class="text-slate-600">Rindfleisch-Paket „Grill & Genuss“ • 1 Stück</p>
+                <p class="text-slate-500 mt-1">DHL Tracking wird nach Einlieferung aktiv</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Hinweise -->
+        <section class="grid gap-4 md:grid-cols-2 text-xs">
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="font-semibold text-slate-800 mb-1">Hinweis zur Kühlung</p>
+            <p class="text-slate-600">
+              Du bist für die Einhaltung der Kühlkette verantwortlich. Unsere Plattform dokumentiert nur
+              Versandart und Versandzeitpunkt. Bitte nutze geeignete Isolierboxen und Kühlakkus.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-100 p-4">
+            <p class="font-semibold text-slate-800 mb-1">Provision & Auszahlungen</p>
+            <p class="text-slate-600">
+              Schröder Direkt behält automatisch 15 % Provision ein und zahlt die gesammelten Bestellungen
+              wöchentlich an dich aus. Eine Übersicht findest du im Bereich „Auszahlungen“.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
